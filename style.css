@@ -121,11 +121,7 @@ img { display: block; max-width: 100%; }
 .arcade-screen-top, .arcade-screen-bottom { display: flex; justify-content: space-between; gap: 18px; color: #b45e88; font: 700 clamp(.48rem, 1vw, .75rem) var(--mono); letter-spacing: .04em; }
 .arcade-screen-top { border-bottom: 1px solid rgba(217,141,178,.28); padding-bottom: 13px; }.arcade-screen-bottom { border-top: 1px solid rgba(217,141,178,.28); padding-top: 13px; }
 .arcade-screen-content { min-height: 340px; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; }
-.arcade-kicker { color: #d98db2; font: 700 clamp(.58rem, 1.5vw, .9rem) var(--mono); letter-spacing: .18em; }
-.arcade-screen h1 { margin: 20px 0 0; color: #d979ac; font: 800 clamp(3rem, 10vw, 8.6rem)/.84 var(--mono); letter-spacing: -.12em; text-shadow: 4px 5px 0 #f3b4d1, 7px 8px 0 rgba(135,66,100,.15); }
-.arcade-screen-content p { margin: 17px 0 0; color: var(--ink); font: 700 clamp(.9rem, 2vw, 1.35rem) var(--orbitron); letter-spacing: .16em; }
-.arcade-enter { display: inline-flex; align-items: center; gap: 12px; margin-top: 30px; padding: 12px 19px; color: #fff; border: 1px solid #c46f9c; border-radius: 3px; background: linear-gradient(135deg, #e39ac0, #b874a0); box-shadow: 3px 4px 0 rgba(91,66,108,.18); font: 700 .62rem var(--mono); letter-spacing: .08em; transition: transform .25s, box-shadow .25s; }
-.arcade-enter:hover { color: #fff; transform: translateY(-3px); box-shadow: 4px 7px 0 rgba(91,66,108,.2); }
+.arcade-screen h1 { margin: 0; color: #d979ac; font: 800 clamp(3rem, 10vw, 8.6rem)/.84 var(--mono); letter-spacing: -.12em; text-shadow: 4px 5px 0 #f3b4d1, 7px 8px 0 rgba(135,66,100,.15); }
 .arcade-console { position: relative; z-index: 1; height: 120px; margin: 24px -28px 0; border-top: 2px solid rgba(255,255,255,.62); border-radius: 0 0 10px 10px; background: linear-gradient(145deg, #f5bcd6, #d47ea9); box-shadow: inset 0 -13px 20px rgba(120,48,88,.18); }
 .arcade-joystick { position: absolute; bottom: 17px; left: 17%; width: 100px; height: 95px; }
 .joystick-ball { position: absolute; top: 0; left: 22px; width: 58px; height: 58px; border: 2px solid rgba(255,255,255,.8); border-radius: 50%; background: radial-gradient(circle at 30% 25%, #fff, #e8a6ca 35%, #b86d9c 88%); box-shadow: inset -9px -10px 14px rgba(91,66,108,.18), 3px 5px 0 rgba(91,66,108,.16); }
@@ -392,7 +388,6 @@ img { display: block; max-width: 100%; }
   .arcade-console { height: 94px; margin: 16px -16px 0; }
   .arcade-joystick { left: 12%; transform: scale(.72); transform-origin: bottom left; }
   .arcade-buttons { right: 10%; gap: 14px; transform: scale(.72); transform-origin: bottom right; }
-  .arcade-enter { margin-top: 22px; padding: 10px 13px; font-size: .52rem; }
   .hero-intro { min-height: 588px; padding: 7vh 20px 12vh; }
   .hero-intro-title { font-size: clamp(2.6rem, 13vw, 5.7rem); letter-spacing: -.12em; }
   .hero-intro-subtitle { max-width: 310px; font-size: .78rem; }
