@@ -121,9 +121,18 @@ img { display: block; max-width: 100%; }
 .arcade-screen { min-height: 430px; padding: 18px 34px 20px; border: 3px solid rgba(115,47,82,.45); background: radial-gradient(circle at 50% 0, rgba(255,255,255,.86), rgba(255,245,250,.93) 50%, #f9e5ef); box-shadow: inset 0 0 28px rgba(217,141,178,.3), 0 4px 0 rgba(255,255,255,.42); }
 .arcade-screen-top, .arcade-screen-bottom { display: flex; justify-content: space-between; gap: 18px; color: #b45e88; font: 400 clamp(.48rem, 1vw, .75rem) var(--bubble); letter-spacing: .02em; }
 .arcade-screen-top { border-bottom: 1px solid rgba(217,141,178,.28); padding-bottom: 13px; }.arcade-screen-bottom { border-top: 1px solid rgba(217,141,178,.28); padding-top: 13px; }
-.arcade-screen-content { min-height: 340px; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; }
-.fluffy-word { position: relative; z-index: 1; display: flex; align-items: center; justify-content: center; width: 100%; min-height: 210px; margin: 0; white-space: nowrap; transform: rotate(-1deg); }
-.fluffy-letter { position: relative; display: inline-block; margin: 0 -.025em; color: #ec8fba; font: 400 clamp(2.7rem, 8.2vw, 7.3rem)/.82 var(--bubble); letter-spacing: -.06em; -webkit-text-stroke: 2px rgba(180,83,132,.28); text-shadow: 0 2px 0 #ffe0ed, 0 5px 0 #d976a7, 0 9px 0 #b75e8c, 5px 12px 0 rgba(135,66,100,.18); filter: drop-shadow(0 0 4px rgba(255,255,255,.82)); transform-origin: center bottom; }
+.arcade-screen-content { position: relative; min-height: 340px; display: flex; flex-direction: column; align-items: center; justify-content: center; overflow: hidden; text-align: center; }
+.machine-prize { position: absolute; z-index: 0; display: block; pointer-events: none; }
+.prize-ball { width: 34px; aspect-ratio: 1; border: 2px solid rgba(255,255,255,.8); border-radius: 50%; background: radial-gradient(circle at 30% 25%, #fff 0 8%, #f2b5d3 28%, #d277a8 72%, #aa5a85 100%); box-shadow: inset -6px -7px 9px rgba(91,66,108,.18), 2px 4px 0 rgba(91,66,108,.14); }
+.prize-ball-one { top: 22%; left: 9%; transform: rotate(-16deg); }.prize-ball-two { right: 10%; bottom: 23%; width: 48px; transform: rotate(18deg); }
+.prize-capsule { left: 12%; bottom: 19%; width: 40px; height: 62px; border: 2px solid rgba(255,255,255,.82); border-radius: 24px; background: linear-gradient(180deg, #f5bed9 0 48%, #c979a4 49% 100%); box-shadow: 2px 4px 0 rgba(91,66,108,.14); transform: rotate(-17deg); }
+.prize-capsule::after { content: ''; position: absolute; top: 47%; right: 3px; left: 3px; border-top: 2px solid rgba(255,255,255,.72); }
+.prize-star { color: #e28ab5; font: 2.1rem/1 var(--bubble); text-shadow: 2px 3px 0 rgba(183,94,140,.2); }
+.prize-star-one { top: 17%; right: 17%; transform: rotate(14deg); }.prize-star-two { bottom: 18%; left: 25%; font-size: 1.35rem; transform: rotate(-18deg); }
+.prize-ticket { right: 22%; bottom: 17%; width: 50px; height: 30px; border: 2px dashed #d98db2; border-radius: 4px; background: rgba(255,255,255,.52); transform: rotate(13deg); }
+.prize-ticket::after { content: 'PLAY'; position: absolute; inset: 0; display: grid; place-items: center; color: #c66d99; font: 700 .42rem var(--mono); letter-spacing: .08em; }
+.fluffy-word { position: relative; z-index: 1; display: flex; align-items: center; justify-content: center; width: 100%; min-height: 210px; margin: 0; gap: clamp(3px, .75vw, 13px); white-space: nowrap; transform: rotate(-1deg); }
+.fluffy-letter { position: relative; display: inline-block; flex: 0 0 auto; margin: 0; color: #ec8fba; font: 400 clamp(2.7rem, 7vw, 7rem)/.82 var(--bubble); letter-spacing: 0; -webkit-text-stroke: 2px rgba(180,83,132,.28); text-shadow: 0 2px 0 #ffe0ed, 0 5px 0 #d976a7, 0 9px 0 #b75e8c, 5px 12px 0 rgba(135,66,100,.18); filter: drop-shadow(0 0 4px rgba(255,255,255,.82)); transform-origin: center bottom; }
 .fluffy-letter::after { content: ''; position: absolute; inset: 7% 5% 42%; z-index: -1; border-radius: 50%; background: repeating-linear-gradient(105deg, transparent 0 2px, rgba(255,255,255,.28) 2px 3px, transparent 3px 6px); opacity: .82; mix-blend-mode: screen; pointer-events: none; }
 .letter-p { transform: rotate(-3deg) translateY(3px); }.letter-o { transform: rotate(-1deg) translateY(-1px) scale(1.03); }.letter-r { transform: rotate(2deg) translateY(-3px); }.letter-t { transform: rotate(-2deg) translateY(-4px) scale(1.02); }.letter-o-after-t { transform: rotate(1deg) translateY(-2px) scale(1.03); }.letter-f { transform: rotate(2deg) translateY(1px); }.letter-o-two { transform: rotate(-2deg) translateY(3px) scale(1.03); }.letter-l { transform: rotate(2deg) translateY(-2px); }.letter-i { transform: rotate(-1deg) translateY(0); }.letter-o-three { transform: rotate(3deg) translateY(2px) scale(1.03); }
 .arcade-console { position: relative; z-index: 1; height: 120px; margin: 24px -28px 0; border-top: 2px solid rgba(255,255,255,.62); border-radius: 0 0 10px 10px; background: linear-gradient(145deg, #f5bcd6, #d47ea9); box-shadow: inset 0 -13px 20px rgba(120,48,88,.18); }
@@ -387,8 +396,9 @@ img { display: block; max-width: 100%; }
   .arcade-bezel { padding: 10px; border-radius: 14px 14px 5px 5px; }
   .arcade-screen { min-height: 360px; padding: 13px 12px 15px; }
   .arcade-screen-content { min-height: 270px; }
-  .fluffy-word { width: 100%; min-height: 150px; margin: 0; }
-  .fluffy-letter { font-size: clamp(2.25rem, 14vw, 5.2rem); letter-spacing: -.1em; margin: 0 -.035em; -webkit-text-stroke-width: 1px; text-shadow: 0 2px 0 #ffe0ed, 0 4px 0 #d976a7, 0 7px 0 #b75e8c, 3px 9px 0 rgba(135,66,100,.18); }
+  .fluffy-word { width: 100%; min-height: 150px; margin: 0; gap: clamp(2px, 1vw, 6px); }
+  .fluffy-letter { font-size: clamp(1.65rem, 10vw, 3.8rem); letter-spacing: 0; margin: 0; -webkit-text-stroke-width: 1px; text-shadow: 0 2px 0 #ffe0ed, 0 4px 0 #d976a7, 0 7px 0 #b75e8c, 3px 9px 0 rgba(135,66,100,.18); }
+  .machine-prize { transform: scale(.72); }
   .arcade-screen-top, .arcade-screen-bottom { gap: 8px; font-size: .4rem; }
   .arcade-console { height: 94px; margin: 16px -16px 0; }
   .arcade-joystick { left: 12%; transform: scale(.72); transform-origin: bottom left; }
