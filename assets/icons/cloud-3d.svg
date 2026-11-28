@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 110" width="180" height="110" aria-hidden="true">
+  <defs>
+    <linearGradient id="cloudGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#FFF5ED"/>
+    </linearGradient>
+  </defs>
+  <path d="M36 92 C20 92 10 81 10 66 C10 53 20 42 33 41 C37 22 54 10 74 10 C92 10 107 20 113 35 C118 32 124 30 131 30 C152 30 168 46 168 65 C168 81 156 92 140 92 Z" fill="url(#cloudGrad)" stroke="#A94F7B" stroke-width="3.5"/>
+  <path d="M34 52 C42 36 58 26 75 26" fill="none" stroke="#F2D5DF" stroke-width="5" stroke-linecap="round"/>
+</svg>

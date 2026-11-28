@@ -1,0 +1,634 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lely Karimah — Portofolio</title>
+  <meta name="description" content="Portofolio pribadi Lely Karimah — mahasiswi Informatika, kreator, dan pegiat organisasi." />
+  <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml" />
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500;9..40,600;9..40,700&family=Orbitron:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&family=Space+Mono:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ═══ SCROLL PROGRESS BAR ═══ -->
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- ═══ NAVIGATION ═══ -->
+  <nav class="navbar" id="navbar" role="navigation" aria-label="Main navigation">
+    <div class="nav-container">
+      <a href="#home" class="nav-logo" aria-label="Lely Karimah home">LK<span>.</span></a>
+      <ul class="nav-links" id="navLinks" role="list">
+        <li><a href="#home"       class="nav-link active">Home</a></li>
+        <li><a href="#about"      class="nav-link">About</a></li>
+        <li><a href="#experience" class="nav-link">Experience</a></li>
+        <li><a href="#projects"   class="nav-link">Projects</a></li>
+        <li><a href="#skills"     class="nav-link">Skills</a></li>
+        <li><a href="#gallery"    class="nav-link">Gallery</a></li>
+        <li><a href="#contact"    class="nav-link">Contact</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Toggle navigation menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <main>
+
+    <!-- ════════════════════════════════════
+         BAGIAN 01 — BERANDA
+    ════════════════════════════════════ -->
+    <section class="hero" id="home" aria-label="Bagian beranda">
+
+      <div class="hero-inner">
+        <div class="hero-intro">
+          <div class="hero-intro-sky" aria-hidden="true"></div>
+          <h1 class="hero-intro-title">PORTOFOLIO<br>LELY KARIMAH</h1>
+          <p class="hero-intro-subtitle">selamat datang di ruang yang memperkenalkan perjalanan, karya, dan pengalaman saya</p>
+          <a class="hero-intro-enter" href="#about">KENALI PORTOFOLIO SAYA <span>↓</span></a>
+        </div>
+      </div>
+
+      <div class="hero-marquee" aria-label="Pesan berjalan">
+        <div class="marquee-track">
+          <span>TEKNOLOGI BERTEMU KREATIVITAS</span><b>✦</b><span>JURNAL KREATIF</span><b>✦</b><span>UIN BANTEN</span><b>✦</b>
+          <span>TEKNOLOGI BERTEMU KREATIVITAS</span><b>✦</b><span>JURNAL KREATIF</span><b>✦</b><span>UIN BANTEN</span><b>✦</b>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ════════════════════════════════════
+         BAGIAN 02 — TENTANG
+    ════════════════════════════════════ -->
+    <section class="about-section section-pad" id="about" aria-label="Bagian tentang">
+      <div class="container">
+
+        <header class="sec-header reveal">
+          <span class="sec-num mono-label">02</span>
+           <h2 class="sec-title">KENALI LELY.</h2>
+          <div class="sec-line"></div>
+        </header>
+
+        <div class="about-grid">
+          <!-- Kiri: Foto polaroid + label -->
+          <div class="about-photo-col reveal-left">
+            <div class="profile-verifier">
+              <div class="verifier-header">
+                <span class="verifier-brand">CAPTCHA</span>
+                <span class="verifier-code">PROFILE_01</span>
+              </div>
+              <div class="verifier-screen">
+                <span>WELCOME</span>
+                <strong>PRESS "VERIFY"</strong>
+              </div>
+              <div class="profile-photo-frame">
+                <div class="profile-photo-grid" aria-hidden="true"></div>
+                <span class="profile-check check-top-left" aria-hidden="true">✓</span>
+                <span class="profile-check check-top-right" aria-hidden="true">✓</span>
+                <span class="profile-check check-bottom-left" aria-hidden="true">✓</span>
+                <span class="profile-check check-bottom-right" aria-hidden="true">✓</span>
+                <img src="assets/profile/WhatsApp Image 2026-11-26 at 20.06.49 (2).jpeg" alt="Portrait of Lely Karimah" class="profile-person" />
+                <img src="assets/profile/lely-cutout.png" alt="" class="profile-person-cutout" aria-hidden="true" />
+              </div>
+              <div class="verifier-toolbar">
+                <span aria-hidden="true">↻</span>
+                <span aria-hidden="true">◉</span>
+                <span aria-hidden="true">!</span>
+                <span class="verifier-user">LELY / PORTFOLIO</span>
+                <span class="verify-button">VERIFY</span>
+              </div>
+              <div class="verifier-caption">LELY KARIMAH · CREATIVE PROFILE</div>
+            </div>
+
+            <!-- Role tags -->
+            <div class="role-tags">
+               <span class="role-tag tag-rose">MAHASISWI INFORMATIKA</span>
+              <span class="role-tag tag-pink">PENJELAJAH KREATIF</span>
+            </div>
+
+            <!-- Kartu pendidikan -->
+            <div class="edu-card">
+              <div class="edu-card-icon" aria-hidden="true">✦</div>
+              <div class="edu-card-label mono-label">EDUCATION</div>
+              <div class="edu-uni">UIN Sultan Maulana Hasanuddin Banten</div>
+              <div class="edu-detail">Informatika &nbsp;·&nbsp; Semester 7</div>
+            </div>
+          </div>
+
+          <!-- Kanan: Cerita singkat -->
+          <div class="about-text-col reveal-right">
+            <div class="about-quote-mark" aria-hidden="true">"</div>
+            <div class="about-body-wrap">
+              <p class="about-p">Halo! Saya <strong>Lely Karimah</strong>, mahasiswi Informatika semester 7 di Universitas Islam Negeri Sultan Maulana Hasanuddin Banten.</p>
+              <p class="about-p">Saya tertarik pada teknologi, inovasi digital, dan kegiatan kreatif. Selama perjalanan akademik, saya mengeksplorasi berbagai proyek, termasuk pengembangan aplikasi mobile dan Internet of Things (IoT).</p>
+              <p class="about-p">Di luar perkuliahan, saya aktif mengikuti kegiatan organisasi, kompetisi, dan pengalaman kreatif. Perjalanan sebagai <strong>Sekretaris Umum HMPS Informatika</strong>, anggota divisi DEMA-U, serta peserta kompetisi MUSE membantu saya mengembangkan kemampuan komunikasi, kerja sama, organisasi, dan kreativitas.</p>
+              <p class="about-p">Saya juga senang mengeksplorasi dunia kecantikan dan membuat konten yang berkaitan dengan beauty.</p>
+              <p class="about-p about-closing">Saya percaya setiap pengalaman adalah kesempatan untuk <em>belajar, berkembang, dan menciptakan sesuatu yang bermakna.</em></p>
+            </div>
+            <div class="about-handnote">✦ terus belajar, terus berkembang ✦</div>
+          </div>
+        </div>
+
+      </div>
+      <!-- Background deco -->
+      <div class="bg-deco bg-deco-orb" aria-hidden="true"></div>
+      <div class="bg-deco bg-deco-flower" aria-hidden="true">✦</div>
+      <div class="bg-deco bg-deco-star" aria-hidden="true">✧</div>
+       <div class="about-sticker" aria-hidden="true">CATATAN DIGITAL ✦</div>
+      <img class="deco-icon about-folder-icon" src="assets/icons/folder-3d.svg" alt="" aria-hidden="true">
+    </section>
+
+
+    <!-- ════════════════════════════════════
+         BAGIAN 03 — PENGALAMAN
+    ════════════════════════════════════ -->
+    <section class="experience-section section-pad" id="experience" aria-label="Bagian pengalaman">
+      <div class="container">
+
+        <header class="sec-header reveal">
+          <span class="sec-num mono-label">03</span>
+          <h2 class="sec-title">PERJALANAN &amp;<br>PENGALAMAN.</h2>
+          <div class="sec-line"></div>
+        </header>
+
+        <div class="timeline">
+
+          <!-- PENGALAMAN 01 -->
+          <article class="timeline-item reveal" aria-label="Pengalaman 01">
+            <div class="tl-dot" aria-hidden="true"></div>
+            <div class="exp-card">
+              <div class="exp-card-top">
+                <span class="exp-num mono-label">01</span>
+                <span class="exp-category mono-label">ORGANISASI</span>
+              </div>
+              <h3 class="exp-title">SEKRETARIS UMUM — HMPS INFORMATIKA</h3>
+              <div class="exp-meta">
+                <span class="exp-period mono-label">2023 – 2024</span>
+              </div>
+              <p class="exp-desc">Menjalankan peran sebagai Sekretaris Umum HMPS Informatika dengan tanggung jawab pada administrasi organisasi, pengelolaan dokumen, notulensi rapat, surat-menyurat, dan koordinasi internal.</p>
+              <div class="exp-tape" aria-hidden="true"></div>
+            </div>
+          </article>
+
+          <!-- PENGALAMAN 02 -->
+          <article class="timeline-item reveal" aria-label="Pengalaman 02">
+            <div class="tl-dot" aria-hidden="true"></div>
+            <div class="exp-card exp-alt">
+              <div class="exp-card-top">
+                <span class="exp-num mono-label">02</span>
+                <span class="exp-category mono-label">ORGANISASI</span>
+              </div>
+              <h3 class="exp-title">ANGGOTA DIVISI — DEMA-U</h3>
+              <div class="exp-meta">
+                <span class="exp-period mono-label">Sedang dijalani</span>
+              </div>
+              <p class="exp-desc">Berpartisipasi sebagai anggota divisi dalam kegiatan organisasi mahasiswa tingkat universitas, berkontribusi dalam kerja sama tim, kegiatan organisasi, dan pelaksanaan program.</p>
+              <div class="exp-tape" aria-hidden="true"></div>
+            </div>
+          </article>
+
+          <!-- PENGALAMAN 03 -->
+          <article class="timeline-item reveal" aria-label="Pengalaman 03">
+            <div class="tl-dot" aria-hidden="true"></div>
+            <div class="exp-card">
+              <div class="exp-card-top">
+                <span class="exp-num mono-label">03</span>
+                <span class="exp-category mono-label">KOMPETISI</span>
+              </div>
+              <h3 class="exp-title">MUSE — KOMPETISI MODEL MUA</h3>
+              <div class="exp-meta">
+                <span class="exp-period mono-label">Peserta kompetisi</span>
+              </div>
+              <p class="exp-desc">Berpartisipasi dalam kompetisi Model MUA MUSE sebagai kesempatan untuk mengeksplorasi kecantikan, kreativitas, kepercayaan diri, dan pengembangan diri.</p>
+              <div class="exp-tape" aria-hidden="true"></div>
+            </div>
+          </article>
+
+          <!-- PENGALAMAN 04 -->
+          <article class="timeline-item reveal" aria-label="Pengalaman 04">
+            <div class="tl-dot" aria-hidden="true"></div>
+            <div class="exp-card exp-alt">
+              <div class="exp-card-top">
+                <span class="exp-num mono-label">04</span>
+                <span class="exp-category mono-label">KREATIF</span>
+              </div>
+              <h3 class="exp-title">KONTEN KECANTIKAN</h3>
+              <div class="exp-meta">
+                <span class="exp-period mono-label">Kegiatan kreatif</span>
+              </div>
+              <p class="exp-desc">Mengeksplorasi konten kecantikan, ekspresi kreatif, dan cerita visual melalui ketertarikan pada industri kecantikan.</p>
+              <div class="exp-tape" aria-hidden="true"></div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ════════════════════════════════════
+         BAGIAN 04 — PROYEK
+    ════════════════════════════════════ -->
+    <section class="projects-section section-pad" id="projects" aria-label="Bagian proyek">
+      <div class="container">
+
+        <header class="sec-header reveal">
+          <span class="sec-num mono-label">04</span>
+           <h2 class="sec-title">PROYEK PILIHAN.</h2>
+          <div class="sec-line"></div>
+        </header>
+
+        <div class="projects-grid">
+
+           <!-- PROYEK 01 — BESAR -->
+          <article class="proj-card proj-featured reveal-left" aria-label="Proyek Mobile SIAKAD">
+            <div class="proj-visual">
+              <span class="proj-num mono-label">01</span>
+              <div class="proj-mockup proj-mockup-photo">
+                <div class="project-image-stack">
+                  <img src="assets/projects/magang.jpeg" alt="Pratinjau dasbor Mobile SIAKAD" />
+                  <img src="assets/projects/magangg.jpeg" alt="Pratinjau pengguna Mobile SIAKAD" />
+                </div>
+              </div>
+              <div class="proj-category-badge mono-label">PENGEMBANGAN APLIKASI</div>
+            </div>
+            <div class="proj-info">
+              <h3 class="proj-title">MOBILE SIAKAD</h3>
+              <p class="proj-desc">Proyek sistem informasi akademik mobile yang dirancang untuk membantu kebutuhan informasi akademik mahasiswa. Proyek ini menggunakan Laravel dan Visual Studio Code dalam proses pengembangannya.</p>
+              <div class="proj-tags">
+                <span class="tech-tag">Laravel</span>
+                <span class="tech-tag">Visual Studio Code</span>
+              </div>
+              <button class="btn btn-proj" data-modal="modal1" aria-label="Lihat detail Mobile SIAKAD">LIHAT DETAIL →</button>
+            </div>
+            <div class="proj-tape" aria-hidden="true"></div>
+          </article>
+
+           <!-- PROYEK 02 -->
+          <article class="proj-card reveal-right" aria-label="Proyek Smart Health Monitor">
+            <div class="proj-visual">
+              <span class="proj-num mono-label">02</span>
+              <div class="proj-mockup proj-mockup-photo">
+                <div class="project-image-stack">
+                  <img src="assets/projects/projek iot.jpeg" alt="Pratinjau perangkat Smart Health Monitor" />
+                  <img src="assets/projects/projek iott.jpeg" alt="Pratinjau OLED Smart Health Monitor" />
+                </div>
+              </div>
+              <div class="proj-category-badge mono-label">INTERNET OF THINGS</div>
+            </div>
+            <div class="proj-info">
+              <h3 class="proj-title">SMART HEALTH MONITOR</h3>
+              <p class="proj-desc">Proyek Internet of Things untuk mengembangkan sistem pemantauan kesehatan menggunakan Arduino. Proyek ini mengeksplorasi penerapan perangkat elektronik dan sensor untuk pemantauan kesehatan.</p>
+              <div class="proj-tags">
+                <span class="tech-tag">Arduino</span>
+                <span class="tech-tag">Internet of Things</span>
+              </div>
+              <button class="btn btn-proj" data-modal="modal2" aria-label="Lihat detail Smart Health Monitor">LIHAT DETAIL →</button>
+            </div>
+            <div class="proj-tape" aria-hidden="true"></div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ════════════════════════════════════
+         SECTION 05 — SKILLS
+    ════════════════════════════════════ -->
+    <section class="skills-section section-pad" id="skills" aria-label="Skills section">
+      <div class="container">
+
+        <header class="sec-header reveal">
+          <span class="sec-num mono-label">05</span>
+           <h2 class="sec-title">WHAT I CAN DO.</h2>
+          <div class="sec-line"></div>
+        </header>
+
+        <div class="skills-grid">
+
+           <!-- Technical -->
+          <div class="skill-group reveal">
+            <div class="skill-group-header">
+              <span class="skill-group-icon" aria-hidden="true">⌨</span>
+               <h3 class="skill-group-title">TECHNICAL SKILLS</h3>
+            </div>
+            <div class="skill-cards">
+              <div class="skill-card"><span class="skill-icon" aria-hidden="true">⚙</span><span>Laravel</span></div>
+              <div class="skill-card"><span class="skill-icon" aria-hidden="true">⚡</span><span>Arduino</span></div>
+               <div class="skill-card"><span class="skill-icon" aria-hidden="true">📱</span><span>Mobile App Development</span></div>
+              <div class="skill-card"><span class="skill-icon" aria-hidden="true">🔗</span><span>Internet of Things</span></div>
+            </div>
+          </div>
+
+           <!-- Organizational -->
+          <div class="skill-group reveal">
+            <div class="skill-group-header">
+              <span class="skill-group-icon" aria-hidden="true">◈</span>
+               <h3 class="skill-group-title">ORGANIZATIONAL &amp; SOFT SKILLS</h3>
+            </div>
+            <div class="skill-cards">
+                <div class="skill-card"><span class="skill-icon" aria-hidden="true">📋</span><span>Administration</span></div>
+                <div class="skill-card"><span class="skill-icon" aria-hidden="true">💬</span><span>Communication</span></div>
+                <div class="skill-card"><span class="skill-icon" aria-hidden="true">🤝</span><span>Teamwork</span></div>
+                <div class="skill-card"><span class="skill-icon" aria-hidden="true">🗂</span><span>Coordination</span></div>
+                <div class="skill-card"><span class="skill-icon" aria-hidden="true">🏛</span><span>Organization</span></div>
+            </div>
+          </div>
+
+           <!-- Creative -->
+          <div class="skill-group reveal">
+            <div class="skill-group-header">
+              <span class="skill-group-icon" aria-hidden="true">✦</span>
+               <h3 class="skill-group-title">CREATIVE SKILLS</h3>
+            </div>
+            <div class="skill-cards">
+                <div class="skill-card"><span class="skill-icon" aria-hidden="true">💄</span><span>Beauty Content</span></div>
+                <div class="skill-card"><span class="skill-icon" aria-hidden="true">🎨</span><span>Creative Exploration</span></div>
+                <div class="skill-card"><span class="skill-icon" aria-hidden="true">👁</span><span>Visual Creativity</span></div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ════════════════════════════════════
+         SECTION 06 — GALLERY
+    ════════════════════════════════════ -->
+    <section class="gallery-section section-pad" id="gallery" aria-label="Gallery section">
+      <div class="container">
+
+        <header class="sec-header reveal">
+          <span class="sec-num mono-label">06</span>
+           <h2 class="sec-title">MY LITTLE WORLD.</h2>
+          <div class="sec-line"></div>
+        </header>
+
+        <!-- Filter buttons -->
+         <div class="gallery-filters reveal" role="group" aria-label="Gallery filters">
+          <button class="gal-btn active" data-filter="all">ALL</button>
+           <button class="gal-btn" data-filter="org">ORGANIZATION ACTIVITIES</button>
+           <button class="gal-btn" data-filter="muse">MUSE COMPETITION</button>
+           <button class="gal-btn" data-filter="beauty">BEAUTY CONTENT</button>
+           <button class="gal-btn" data-filter="tech">TECHNOLOGY PROJECTS</button>
+           <button class="gal-btn" data-filter="campus">CAMPUS ACTIVITIES</button>
+        </div>
+
+         <!-- Gallery collage grid -->
+        <div class="gallery-grid" id="galleryGrid">
+
+          <div class="gal-item gal-large" data-cat="org" data-description="Served as General Secretary of HMPS Informatika, supporting administration, document management, meeting records, correspondence, and internal coordination." style="--rot:-2deg;">
+            <div class="gal-polaroid">
+              <div class="gal-ph" style="--ph-bg:#E8C2D4;"><img src="assets/images/Sekretaris hmps.jpeg" alt="HMPS Informatika organization activity">
+                <span class="gal-ph-icon" aria-hidden="true">🏛</span>
+                <span class="gal-ph-label">Organization Activity</span>
+              </div>
+              <div class="gal-tape-strip" aria-hidden="true"></div>
+              <div class="gal-cap">hmps informatika</div>
+            </div>
+          </div>
+
+          <div class="gal-item" data-cat="muse" data-description="A creative exploration experience through participation in the MUSE Model MUA competition." style="--rot:1.5deg;">
+            <div class="gal-polaroid">
+              <div class="gal-ph" style="--ph-bg:#D98DB2;"><img src="assets/images/muse competition.jpeg" alt="MUSE competition">
+                <span class="gal-ph-icon" aria-hidden="true">💄</span>
+                <span class="gal-ph-label">MUSE Competition</span>
+              </div>
+              <div class="gal-tape-strip" aria-hidden="true"></div>
+              <div class="gal-cap">muse ✦</div>
+            </div>
+          </div>
+
+          <div class="gal-item" data-cat="beauty" data-description="Exploring beauty-related content through visual presentation, creative styling, and digital expression." style="--rot:-1deg;">
+            <div class="gal-polaroid">
+              <div class="gal-ph" style="--ph-bg:#E8C2D4;"><img src="assets/images/beauty content.jpeg" alt="Beauty content activity">
+                <span class="gal-ph-icon" aria-hidden="true">✿</span>
+                <span class="gal-ph-label">Beauty Content</span>
+              </div>
+              <div class="gal-tape-strip" aria-hidden="true"></div>
+              <div class="gal-cap">beauty diary</div>
+            </div>
+          </div>
+
+          <div class="gal-item gal-tall" data-cat="campus" data-description="A campus discussion activity focused on equality and shared perspectives in the university community." style="--rot:2deg;">
+             <div class="gal-polaroid">
+               <div class="gal-ph" style="--ph-bg:#E8C2D4;"><img src="assets/images/kajian kesetaraan gender.jpeg" alt="Campus equality discussion">
+                <span class="gal-ph-icon" aria-hidden="true">◌</span>
+                <span class="gal-ph-label">Campus Activity</span>
+              </div>
+              <div class="gal-tape-strip" aria-hidden="true"></div>
+              <div class="gal-cap">campus conversations</div>
+            </div>
+          </div>
+
+          <div class="gal-item" data-cat="campus" data-description="A university-level organizational activity with DEMA-U, contributing to teamwork and program implementation." style="--rot:-1.5deg;">
+            <div class="gal-polaroid">
+              <div class="gal-ph" style="--ph-bg:#B7A0D5;"><img src="assets/images/dema u.jpeg" alt="DEMA-U campus activity">
+                <span class="gal-ph-icon" aria-hidden="true">📚</span>
+                <span class="gal-ph-label">Campus Life</span>
+              </div>
+              <div class="gal-tape-strip" aria-hidden="true"></div>
+              <div class="gal-cap">campus days</div>
+            </div>
+          </div>
+
+          <div class="gal-item" data-cat="beauty" data-description="A beauty content competition experience combining visual creativity, presentation, and confidence." style="--rot:-2.5deg;">
+            <div class="gal-polaroid">
+              <div class="gal-ph" style="--ph-bg:#D98DB2;"><img src="assets/images/lomba beauty content.jpeg" alt="Beauty content competition">
+                <span class="gal-ph-icon" aria-hidden="true">💅</span>
+                <span class="gal-ph-label">Beauty Session</span>
+              </div>
+              <div class="gal-tape-strip" aria-hidden="true"></div>
+              <div class="gal-cap">beauty session</div>
+            </div>
+          </div>
+
+          <div class="gal-item gal-large" data-cat="muse" data-description="A MUSE show moment connected to creative performance, styling, and visual expression." style="--rot:0.5deg;">
+            <div class="gal-polaroid">
+              <div class="gal-ph" style="--ph-bg:#D98DB2;"><img src="assets/images/muse show.jpeg" alt="MUSE show">
+                <span class="gal-ph-icon" aria-hidden="true">🌹</span>
+                <span class="gal-ph-label">MUSE Show</span>
+              </div>
+              <div class="gal-tape-strip" aria-hidden="true"></div>
+              <div class="gal-cap">on stage ✦</div>
+            </div>
+          </div>
+
+          <div class="gal-item" data-cat="campus" data-description="A personal campus moment reflecting everyday student life at UIN Sultan Maulana Hasanuddin Banten." style="--rot:2deg;">
+            <div class="gal-polaroid">
+              <div class="gal-ph" style="--ph-bg:#E8C2D4;"><img src="assets/images/campus moments.jpeg" alt="Campus moment">
+                <span class="gal-ph-icon" aria-hidden="true">🎓</span>
+                 <span class="gal-ph-label">Lely / Campus Moment</span>
+              </div>
+              <div class="gal-tape-strip" aria-hidden="true"></div>
+              <div class="gal-cap">uin banten</div>
+            </div>
+           </div>
+
+          <div class="gal-item" data-cat="tech" data-description="A technology project exploration using Arduino and Internet of Things concepts for a health monitoring system." style="--rot:-1deg;">
+             <div class="gal-polaroid">
+               <div class="gal-ph" style="--ph-bg:#B7A0D5;"><img src="assets/projects/projek iott.jpeg" alt="Technology project developed with Arduino">
+                 <span class="gal-ph-icon" aria-hidden="true">⌁</span>
+                 <span class="gal-ph-label">Technology Project</span>
+               </div>
+               <div class="gal-tape-strip" aria-hidden="true"></div>
+               <div class="gal-cap">tech projects</div>
+             </div>
+           </div>
+
+         </div>
+      </div>
+    </section>
+
+
+    <!-- ════════════════════════════════════
+         SECTION 07 — CONTACT
+    ════════════════════════════════════ -->
+    <section class="contact-section" id="contact" aria-label="Contact section">
+      <div class="contact-inner">
+        <div class="container">
+
+          <header class="sec-header sec-header-light reveal">
+            <span class="sec-num mono-label">07</span>
+            <h2 class="sec-title">LET'S CONNECT!</h2>
+            <div class="sec-line sec-line-light"></div>
+          </header>
+
+          <div class="contact-layout">
+
+            <div class="contact-text reveal">
+              <p class="contact-quote">"Thank you for visiting my portfolio. I'm always excited to learn, collaborate, and explore new opportunities."</p>
+              <div class="contact-sign handnote">— lely karimah &nbsp;✦</div>
+            </div>
+
+            <div class="contact-links reveal">
+              <a href="mailto:lelykarimah485@gmail.com" class="contact-item" aria-label="Email Lely Karimah">
+                <div class="contact-icon-wrap" aria-hidden="true">✉</div>
+                <div class="contact-info">
+                  <div class="contact-label mono-label">EMAIL</div>
+                  <div class="contact-val">lelykarimah485@gmail.com</div>
+                </div>
+              </a>
+              <a href="https://www.instagram.com/lelykarimah_?dmpr=ZHV3c3VpZmkyc3Zu" class="contact-item" target="_blank" rel="noopener noreferrer" aria-label="Lely Karimah on Instagram">
+                <div class="contact-icon-wrap" aria-hidden="true">◈</div>
+                <div class="contact-info">
+                  <div class="contact-label mono-label">INSTAGRAM</div>
+                  <div class="contact-val">@lelykarimah_</div>
+                </div>
+              </a>
+              <a href="https://www.tiktok.com/@03rimaww?_r=1&amp;_t=ZS-9Bm5KVTnzXx" class="contact-item" target="_blank" rel="noopener noreferrer" aria-label="Lely Karimah on TikTok">
+                <div class="contact-icon-wrap" aria-hidden="true">♪</div>
+                <div class="contact-info">
+                  <div class="contact-label mono-label">TIKTOK</div>
+                  <div class="contact-val">@03rimaww</div>
+                </div>
+              </a>
+              <a href="https://wa.me/628871775078" class="contact-item" target="_blank" rel="noopener noreferrer" aria-label="Contact Lely Karimah on WhatsApp">
+                <div class="contact-icon-wrap" aria-hidden="true">✆</div>
+                <div class="contact-info">
+                  <div class="contact-label mono-label">WHATSAPP</div>
+                  <div class="contact-val">+62 887-1775-078</div>
+                </div>
+              </a>
+            </div>
+
+            <div class="contact-cta reveal">
+              <a href="mailto:lelykarimah485@gmail.com" class="btn btn-contact">GET IN TOUCH</a>
+            </div>
+          </div>
+
+          <!-- Decorative stamps -->
+          <div class="vintage-stamp stamp-contact-1" aria-hidden="true">
+             <div class="stamp-body"><div class="stamp-year">LK</div><div class="stamp-sub">CREATIVE</div></div>
+          </div>
+          <div class="vintage-stamp stamp-contact-2" aria-hidden="true">
+             <div class="stamp-body"><div class="stamp-year">2026</div><div class="stamp-sub">PORTFOLIO</div></div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+
+  <!-- ════════════════════════════════════
+       FOOTER
+  ════════════════════════════════════ -->
+  <footer class="footer" role="contentinfo">
+    <div class="footer-inner">
+      <div class="footer-logo">LELY KARIMAH</div>
+       <p class="footer-tagline">Technology Meets Creativity.</p>
+       <div class="footer-decos" aria-hidden="true">✦ &nbsp; ◌ &nbsp; ✧</div>
+      <div class="footer-rule"></div>
+       <p class="footer-copy mono-label">© 2026 Lely Karimah. All Rights Reserved.</p>
+    </div>
+  </footer>
+
+
+  <!-- ════════════════════════════════════
+        PROJECT MODALS
+  ════════════════════════════════════ -->
+  <div class="modal-overlay" id="modal1" role="dialog" aria-modal="true" aria-labelledby="modal1-title" aria-hidden="true">
+    <div class="modal-card">
+       <button class="modal-close" aria-label="Close project details">✕</button>
+       <span class="modal-num mono-label">PROYEK 01</span>
+      <h2 class="modal-title" id="modal1-title">MOBILE SIAKAD</h2>
+       <span class="modal-cat mono-label">PENGEMBANGAN APLIKASI MOBILE</span>
+      <div class="modal-thumb-ph modal-thumb-image">
+        <div class="modal-image-grid">
+                  <img src="assets/projects/magang.jpeg" alt="Pratinjau dasbor Mobile SIAKAD" />
+                  <img src="assets/projects/magangg.jpeg" alt="Pratinjau pengguna Mobile SIAKAD" />
+        </div>
+      </div>
+       <p class="modal-desc">Proyek sistem informasi akademik mobile yang dirancang untuk membantu kebutuhan informasi akademik mahasiswa. Proyek ini menggunakan Laravel dan Visual Studio Code dalam proses pengembangannya.</p>
+      <div class="modal-tags">
+        <span class="tech-tag">Laravel</span>
+        <span class="tech-tag">Visual Studio Code</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal-overlay" id="modal2" role="dialog" aria-modal="true" aria-labelledby="modal2-title" aria-hidden="true">
+    <div class="modal-card">
+       <button class="modal-close" aria-label="Close project details">✕</button>
+       <span class="modal-num mono-label">PROYEK 02</span>
+      <h2 class="modal-title" id="modal2-title">SMART HEALTH MONITOR</h2>
+      <span class="modal-cat mono-label">INTERNET OF THINGS</span>
+      <div class="modal-thumb-ph modal-thumb-image">
+        <div class="modal-image-grid">
+                  <img src="assets/projects/projek iot.jpeg" alt="Pratinjau perangkat Smart Health Monitor" />
+                  <img src="assets/projects/projek iott.jpeg" alt="Pratinjau OLED Smart Health Monitor" />
+        </div>
+      </div>
+       <p class="modal-desc">Proyek Internet of Things untuk mengembangkan sistem pemantauan kesehatan menggunakan Arduino. Proyek ini mengeksplorasi penerapan perangkat elektronik dan sensor untuk pemantauan kesehatan.</p>
+      <div class="modal-tags">
+        <span class="tech-tag">Arduino</span>
+        <span class="tech-tag">Internet of Things</span>
+      </div>
+    </div>
+  </div>
+
+
+  <!-- ════════════════════════════════════
+       GALLERY LIGHTBOX
+  ════════════════════════════════════ -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-hidden="true">
+     <button class="lightbox-close" id="lbClose" aria-label="Close lightbox">✕</button>
+       <div class="lightbox-body">
+         <img src="" alt="" id="lbImg" />
+         <div class="lightbox-cap mono-label" id="lbCap"></div>
+         <span class="lightbox-desc-label">ACTIVITY DESCRIPTION</span>
+         <p class="lightbox-desc" id="lbDesc"></p>
+       </div>
+  </div>
+
+   <script src="script.js"></script>
+</body>
+</html>
