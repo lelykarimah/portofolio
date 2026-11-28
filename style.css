@@ -19,6 +19,7 @@
   --orbitron: 'Orbitron', 'Space Grotesk', system-ui, sans-serif;
   --serif: 'Space Grotesk', system-ui, sans-serif;
   --mono: 'Space Mono', monospace;
+  --bubble: 'Titan One', 'Arial Black', Impact, sans-serif;
   --nav-h: 74px;
   --radius: 18px;
   --max: 1240px;
@@ -118,10 +119,17 @@ img { display: block; max-width: 100%; }
 .screw-top-left { top: 17px; left: 17px; }.screw-top-right { top: 17px; right: 17px; }.screw-bottom-left { bottom: 16px; left: 17px; }.screw-bottom-right { right: 17px; bottom: 16px; }
 .arcade-bezel { position: relative; z-index: 1; padding: 22px; border: 2px solid rgba(122,48,87,.48); border-radius: 20px 20px 8px 8px; background: linear-gradient(145deg, #eeb1cd, #b96795); box-shadow: inset 0 0 0 8px rgba(255,255,255,.18), inset 0 -12px 18px rgba(91,66,108,.25); }
 .arcade-screen { min-height: 430px; padding: 18px 34px 20px; border: 3px solid rgba(115,47,82,.45); background: radial-gradient(circle at 50% 0, rgba(255,255,255,.86), rgba(255,245,250,.93) 50%, #f9e5ef); box-shadow: inset 0 0 28px rgba(217,141,178,.3), 0 4px 0 rgba(255,255,255,.42); }
-.arcade-screen-top, .arcade-screen-bottom { display: flex; justify-content: space-between; gap: 18px; color: #b45e88; font: 700 clamp(.48rem, 1vw, .75rem) var(--mono); letter-spacing: .04em; }
+.arcade-screen-top, .arcade-screen-bottom { display: flex; justify-content: space-between; gap: 18px; color: #b45e88; font: 400 clamp(.48rem, 1vw, .75rem) var(--bubble); letter-spacing: .02em; }
 .arcade-screen-top { border-bottom: 1px solid rgba(217,141,178,.28); padding-bottom: 13px; }.arcade-screen-bottom { border-top: 1px solid rgba(217,141,178,.28); padding-top: 13px; }
+.arcade-claw { position: absolute; top: 14px; left: 12%; z-index: 2; width: 80px; height: 175px; filter: drop-shadow(3px 5px 2px rgba(91,66,108,.16)); animation: claw-play 6s ease-in-out infinite; transform-origin: top center; }
+.claw-cable { position: absolute; top: -4px; left: 31px; width: 14px; height: 76px; border: 3px solid #b3aab3; border-top: 0; background: repeating-linear-gradient(90deg, #d98db2 0 3px, #f3c1d9 3px 6px); }
+.claw-head { position: absolute; top: 61px; left: 17px; width: 43px; height: 38px; border: 4px solid #a7aab4; border-radius: 8px 8px 14px 14px; background: linear-gradient(90deg, #fff, #a7aab4 48%, #fff); }
+.claw-head::after { content: ''; position: absolute; right: 15px; bottom: -20px; width: 7px; height: 23px; border-radius: 0 0 7px 7px; background: #a7aab4; }
+.claw-arm { position: absolute; top: 95px; width: 8px; height: 57px; border: 3px solid #9d9da8; border-top: 0; border-radius: 0 0 18px 18px; background: #d8d9df; transform-origin: top center; }
+.claw-arm::after { content: ''; position: absolute; bottom: -15px; left: -9px; width: 17px; height: 19px; border-right: 5px solid #9898a2; border-bottom: 5px solid #9898a2; border-radius: 0 0 15px 0; transform: rotate(24deg); }
+.claw-arm-left { left: 17px; transform: rotate(35deg); }.claw-arm-right { right: 17px; transform: rotate(-35deg); }
 .arcade-screen-content { min-height: 340px; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; }
-.arcade-screen h1 { margin: 0; color: #d979ac; font: 800 clamp(3rem, 10vw, 8.6rem)/.84 var(--mono); letter-spacing: -.12em; text-shadow: 4px 5px 0 #f3b4d1, 7px 8px 0 rgba(135,66,100,.15); }
+.arcade-screen h1 { position: relative; z-index: 1; margin: 0; color: #e487b5; font: 400 clamp(3rem, 10vw, 8.6rem)/.84 var(--bubble); letter-spacing: -.08em; -webkit-text-stroke: 2px rgba(180,83,132,.28); text-shadow: 0 2px 0 #fbd4e6, 0 5px 0 #d26f9f, 0 9px 0 #b75e8c, 5px 12px 0 rgba(135,66,100,.18); filter: drop-shadow(0 0 5px rgba(255,255,255,.7)); }
 .arcade-console { position: relative; z-index: 1; height: 120px; margin: 24px -28px 0; border-top: 2px solid rgba(255,255,255,.62); border-radius: 0 0 10px 10px; background: linear-gradient(145deg, #f5bcd6, #d47ea9); box-shadow: inset 0 -13px 20px rgba(120,48,88,.18); }
 .arcade-joystick { position: absolute; bottom: 17px; left: 17%; width: 100px; height: 95px; }
 .joystick-ball { position: absolute; top: 0; left: 22px; width: 58px; height: 58px; border: 2px solid rgba(255,255,255,.8); border-radius: 50%; background: radial-gradient(circle at 30% 25%, #fff, #e8a6ca 35%, #b86d9c 88%); box-shadow: inset -9px -10px 14px rgba(91,66,108,.18), 3px 5px 0 rgba(91,66,108,.16); }
@@ -355,6 +363,7 @@ img { display: block; max-width: 100%; }
 
 @keyframes float { 0%, 100% { transform: translateY(0) rotate(0); } 50% { transform: translateY(-10px) rotate(8deg); } }
 @keyframes marquee { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+@keyframes claw-play { 0%, 100% { transform: translateX(0) rotate(0); } 22% { transform: translateX(8px) rotate(2deg); } 42% { transform: translateX(8px) translateY(20px) rotate(2deg); } 58% { transform: translateX(8px) translateY(0) rotate(2deg); } 78% { transform: translateX(-5px) rotate(-2deg); } }
 
 @media (max-width: 980px) {
   :root { --nav-h: 68px; }
